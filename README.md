@@ -74,11 +74,7 @@ I'm actively looking for **Software Development, Backend, and AI Engineering** o
 
 ---
 
-### Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/Parvathy333" alt="Parvathy333 GitHub Contribution Chart" width="96%" />
-</p>
+### Contribution Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Parvathy333&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF" alt="Parvathy333 GitHub Streak Stats" />
