@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://parvathy333.github.io"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/parvathy-unnikrishnan-020a75279"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="mailto:parvathyunnikrishnan1234@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
   <a href="https://bytelearn-frontend.vercel.app/welcome.html"><strong>BytLearn (Live)</strong></a> &nbsp;·&nbsp;
