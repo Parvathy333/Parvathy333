@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Parvathy Unnikrishnan — Full-Stack Developer &amp; AI Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0E1730"/>
+      <stop offset="100%" stop-color="#191638"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="78%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="limeGlow" cx="16%" cy="20%" r="30%">
+      <stop offset="0%" stop-color="#B6E645" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="88%" cy="84%" r="28%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020617" flood-opacity="0.6"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#cyanGlow)"/>
+    <rect width="1200" height="360" fill="url(#limeGlow)"/>
+    <rect width="1200" height="360" fill="url(#pinkGlow)"/>
+
+    <!-- Subtle constellation grid -->
+    <g stroke="#93C5FD" stroke-opacity="0.055" stroke-width="1">
+      <line x1="0" y1="72" x2="1200" y2="72"/>
+      <line x1="0" y1="144" x2="1200" y2="144"/>
+      <line x1="0" y1="216" x2="1200" y2="216"/>
+      <line x1="0" y1="288" x2="1200" y2="288"/>
+      <line x1="160" y1="0" x2="160" y2="360"/>
+      <line x1="360" y1="0" x2="360" y2="360"/>
+      <line x1="560" y1="0" x2="560" y2="360"/>
+      <line x1="760" y1="0" x2="760" y2="360"/>
+      <line x1="960" y1="0" x2="960" y2="360"/>
+    </g>
+
+    <!-- Left typography block -->
+    <g transform="translate(76, 0)">
+      <rect x="0" y="60" width="248" height="28" rx="14" fill="#132042" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <circle cx="16" cy="74" r="4" fill="#B6E645"/>
+      <text x="29" y="78.5" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#E0F2FE" letter-spacing="1.0">GITHUB · @PARVATHY333</text>
+
+      <text x="0" y="148" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.4">Parvathy Unnikrishnan</text>
+
+      <text x="2" y="192" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="21" font-weight="500" fill="#E2E8F0">Full-Stack Developer · AI &amp; Systems Builder</text>
+      <text x="2" y="224" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="15.5" fill="#94A3B8">Building AI companions, distributed engines, RAG EdTech &amp; native tools.</text>
+
+      <!-- Focus pills -->
+      <g transform="translate(0, 258)" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600">
+        <rect x="0" y="0" width="118" height="32" rx="16" fill="#12213F" stroke="#38BDF8" stroke-opacity="0.5"/>
+        <text x="59" y="20.5" text-anchor="middle" fill="#E0F2FE">AI Systems</text>
+
+        <rect x="130" y="0" width="108" height="32" rx="16" fill="#12213F" stroke="#B6E645" stroke-opacity="0.5"/>
+        <text x="184" y="20.5" text-anchor="middle" fill="#E7F8AE">RAG / NLP</text>
+
+        <rect x="250" y="0" width="106" height="32" rx="16" fill="#12213F" stroke="#C084FC" stroke-opacity="0.5"/>
+        <text x="303" y="20.5" text-anchor="middle" fill="#F3E8FF">Full-Stack</text>
+
+        <rect x="368" y="0" width="112" height="32" rx="16" fill="#12213F" stroke="#F472B6" stroke-opacity="0.45"/>
+        <text x="424" y="20.5" text-anchor="middle" fill="#FCE7F3">Rust / Win32</text>
+      </g>
+    </g>
+
+    <!-- Right side: Flagship Portfolio Orbit Card -->
+    <g transform="translate(796, 48)" filter="url(#softShadow)">
+      <rect width="330" height="264" rx="22" fill="#0E172E" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5"/>
+      <text x="22" y="34" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">FLAGSHIP ECOSYSTEM</text>
+      <line x1="22" y1="46" x2="308" y2="46" stroke="#FFFFFF" stroke-opacity="0.09"/>
+
+      <g transform="translate(22, 62)" font-family="Segoe UI, system-ui, sans-serif">
+        <rect width="286" height="36" rx="10" fill="#132242" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <circle cx="18" cy="18" r="5" fill="#38BDF8"/>
+        <text x="32" y="22.5" font-size="12.5" font-weight="700" fill="#FFFFFF">E.V.E. System</text>
+        <text x="272" y="22" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#93C5FD">Multi-Worker AI</text>
+
+        <rect y="44" width="286" height="36" rx="10" fill="#132242" stroke="#B6E645" stroke-opacity="0.45"/>
+        <circle cx="18" cy="62" r="5" fill="#B6E645"/>
+        <text x="32" y="66.5" font-size="12.5" font-weight="700" fill="#FFFFFF">BytLearn</text>
+        <text x="272" y="66" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#D9F58C">RAG EdTech</text>
+
+        <rect y="88" width="286" height="36" rx="10" fill="#132242" stroke="#C084FC" stroke-opacity="0.45"/>
+        <circle cx="18" cy="106" r="5" fill="#C084FC"/>
+        <text x="32" y="110.5" font-size="12.5" font-weight="700" fill="#FFFFFF">Laila</text>
+        <text x="272" y="110" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#E9D5FF">Rust Companion</text>
+
+        <rect y="132" width="286" height="36" rx="10" fill="#132242" stroke="#FBBF24" stroke-opacity="0.45"/>
+        <circle cx="18" cy="150" r="5" fill="#FBBF24"/>
+        <text x="32" y="154.5" font-size="12.5" font-weight="700" fill="#FFFFFF">S1000D Fine-Tune</text>
+        <text x="272" y="154" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#FDE68A">XSD → QLoRA</text>
+      </g>
+
+      <text x="165" y="248" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">3 Orgs · 12 Public Repos · Shipping Daily</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.5" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.5"/>
+  </g>
+</svg>
