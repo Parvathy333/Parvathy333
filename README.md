@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Parvathy Unnikrishnan — MCA Student &amp; Software Developer" width="100%" />
+  <img src="assets/header-v2.svg" alt="Parvathy Unnikrishnan — MCA Student &amp; Software Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -15,23 +15,32 @@ I'm actively looking for **Software Development, Backend, and AI Engineering** o
 
 ---
 
-### Projects Worth Clicking
+### Featured Projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://github.com/E-V-E-Engine/eve-system-master">
+        <img src="https://raw.githubusercontent.com/E-V-E-Engine/eve-system-master/main/assets/eve-master-banner.svg" alt="E.V.E. System" width="100%" />
+      </a>
       <h4><a href="https://github.com/E-V-E-Engine/eve-system-master">E.V.E. System</a></h4>
       <p>Distributed AI multi-worker orchestration platform with FastAPI, React 19, durable PostgreSQL job queues, Nginx, Prometheus/Grafana, and <a href="https://github.com/E-V-E-Engine/eve-system-worker">SQLite-receipt workers</a>.</p>
       <p><sub><code>FastAPI</code> · <code>React 19</code> · <code>PostgreSQL</code> · <code>Docker</code></sub></p>
       <p><a href="https://github.com/E-V-E-Engine/eve-system-master"><strong>View repo →</strong></a></p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://github.com/ByteLearn-Team/bytelearn-backend">
+        <img src="https://raw.githubusercontent.com/ByteLearn-Team/bytelearn-backend/main/assets/bytlearn-backend-banner.svg" alt="BytLearn" width="100%" />
+      </a>
       <h4><a href="https://github.com/ByteLearn-Team/bytelearn-backend">BytLearn</a></h4>
       <p>NCERT-grounded NEET-UG study platform covering <strong>79 chapters</strong>, <strong>1,874 pgvector passages</strong>, <strong>817 flashcards</strong>, RAG doubt clearing, and server-graded NTA <strong>+4 / −1 / 0</strong> mock tests.</p>
       <p><sub><code>FastAPI</code> · <code>pgvector</code> · <code>Vercel</code> · <code>Render</code></sub></p>
       <p><a href="https://github.com/ByteLearn-Team/bytelearn-backend"><strong>Backend →</strong></a> &nbsp;·&nbsp; <a href="https://bytelearn-frontend.vercel.app/welcome.html"><strong>Live app →</strong></a></p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://github.com/Parvathy333/Laila">
+        <img src="https://raw.githubusercontent.com/Parvathy333/Laila/main/assets/laila-banner.svg" alt="Laila" width="100%" />
+      </a>
       <h4><a href="https://github.com/Parvathy333/Laila">Laila</a></h4>
       <p>A <strong>543.5 KB</strong> native Windows 11 AI desktop companion written in pure Rust <code>std</code> + Win32 FFI. Zero external crates, zero Electron, DPAPI-encrypted keys, and voice/chat.</p>
       <p><sub><code>Rust</code> · <code>Win32 FFI</code> · <code>WinHTTP</code></sub></p>
