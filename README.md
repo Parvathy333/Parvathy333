@@ -1,56 +1,48 @@
-<p align="center">
-  <img src="assets/header-v2.svg" alt="Parvathy Unnikrishnan — MCA Student &amp; Software Developer" width="100%" />
-</p>
+![Parvathy Unnikrishnan · Software developer and MCA student](assets/night-garden.svg)
 
 <p align="center">
   <a href="https://parvathy333.github.io"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/parvathy-unnikrishnan-020a75279"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="mailto:parvathyunnikrishnan1234@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
   <a href="https://bytelearn-frontend.vercel.app/welcome.html"><strong>BytLearn (Live)</strong></a> &nbsp;·&nbsp;
-  <a href="https://june-ai-sigma.vercel.app/"><strong>June (Live)</strong></a>
-</p>
+  <a href="https://june-ai-sigma.vercel.app/"><strong>June (Live)</strong></a></p>
 
-Hi, I'm **Parvathy** — an **MCA student** who enjoys turning ideas into working, well-engineered software. Most of my projects focus on **backend systems, practical AI/RAG applications, and lightweight native tools** built from scratch.
+## Hi, I'm Parvathy
 
-I'm actively looking for **Software Development, Backend, and AI Engineering** opportunities where I can keep learning from strong teams and ship things people actually use.
+I build backend services and AI applications. Lately I've been exploring how much a computer can do on its own, from running a language model on a CPU to building a Windows companion with native controls.
 
----
+I'm an MCA student looking for opportunities in **software development, backend engineering and applied AI**.
 
-### Featured Projects
+## Selected projects
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/E-V-E-Engine/eve-system-master">
-        <img src="https://raw.githubusercontent.com/E-V-E-Engine/eve-system-master/main/assets/eve-master-banner.svg" alt="E.V.E. System" width="100%" />
-      </a>
-      <h4><a href="https://github.com/E-V-E-Engine/eve-system-master">E.V.E. System</a></h4>
-      <p>Distributed AI multi-worker orchestration platform with FastAPI, React 19, durable PostgreSQL job queues, Nginx, Prometheus/Grafana, and <a href="https://github.com/E-V-E-Engine/eve-system-worker">SQLite-receipt workers</a>.</p>
-      <p><sub><code>FastAPI</code> · <code>React 19</code> · <code>PostgreSQL</code> · <code>Docker</code></sub></p>
-      <p><a href="https://github.com/E-V-E-Engine/eve-system-master"><strong>View repo →</strong></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/ByteLearn-Team/bytelearn-backend">
-        <img src="https://raw.githubusercontent.com/ByteLearn-Team/bytelearn-backend/main/assets/bytlearn-backend-banner.svg" alt="BytLearn" width="100%" />
-      </a>
-      <h4><a href="https://github.com/ByteLearn-Team/bytelearn-backend">BytLearn</a></h4>
-      <p>NCERT-grounded NEET-UG study platform covering <strong>79 chapters</strong>, <strong>1,874 pgvector passages</strong>, <strong>817 flashcards</strong>, RAG doubt clearing, and server-graded NTA <strong>+4 / −1 / 0</strong> mock tests.</p>
-      <p><sub><code>FastAPI</code> · <code>pgvector</code> · <code>Vercel</code> · <code>Render</code></sub></p>
-      <p><a href="https://github.com/ByteLearn-Team/bytelearn-backend"><strong>Backend →</strong></a> &nbsp;·&nbsp; <a href="https://bytelearn-frontend.vercel.app/welcome.html"><strong>Live app →</strong></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Parvathy333/Laila">
-        <img src="https://raw.githubusercontent.com/Parvathy333/Laila/main/assets/laila-banner.svg" alt="Laila" width="100%" />
-      </a>
-      <h4><a href="https://github.com/Parvathy333/Laila">Laila</a></h4>
-      <p>A <strong>543.5 KB</strong> native Windows 11 AI desktop companion written in pure Rust <code>std</code> + Win32 FFI. Zero external crates, zero Electron, DPAPI-encrypted keys, and voice/chat.</p>
-      <p><sub><code>Rust</code> · <code>Win32 FFI</code> · <code>WinHTTP</code></sub></p>
-      <p><a href="https://github.com/Parvathy333/Laila"><strong>View repo →</strong></a></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Parvathy333/nyrak"><img src="assets/work-0.svg" alt="Nyrak" width="100%"/></a>
+<p>Run GGUF language models locally with a standalone Rust binary. The engine uses SIMD instructions on the CPU and includes an offline web interface.</p>
+<a href="https://github.com/Parvathy333/nyrak"><strong>Explore the engine ↗</strong></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Parvathy333/Laila"><img src="assets/work-1.svg" alt="Laila" width="100%"/></a>
+<p>A native Windows companion for voice and text chat. It uses Rust and the Win32 API directly, with Windows DPAPI protecting saved keys.</p>
+<a href="https://github.com/Parvathy333/Laila"><strong>Explore the desktop app ↗</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/E-V-E-Engine/eve-system-master"><img src="assets/work-2.svg" alt="E.V.E." width="100%"/></a>
+<p>A coordinator assigns tasks to <a href="https://github.com/E-V-E-Engine/eve-system-worker">distributed workers</a>. PostgreSQL stores queued jobs, and workers track completed work in SQLite.</p>
+<a href="https://github.com/E-V-E-Engine/eve-system-master"><strong>Explore the coordinator ↗</strong></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteLearn-Team/bytelearn-backend"><img src="assets/work-3.svg" alt="BytLearn" width="100%"/></a>
+<p>A study workspace for NEET-UG students. The FastAPI backend retrieves NCERT passages to ground answers in the textbook. <a href="https://github.com/ByteLearn-Team/bytelearn-frontend">View the frontend</a>.</p>
+<a href="https://github.com/ByteLearn-Team/bytelearn-backend"><strong>Explore the API ↗</strong></a>
+</td>
+</tr>
 </table>
 
-### More Work
+## More projects
 
 | Repository | What it is | Stack |
 | :--- | :--- | :--- |
@@ -63,7 +55,7 @@ I'm actively looking for **Software Development, Backend, and AI Engineering** o
 
 ---
 
-### Skills & Tools
+## Skills and tools
 
 | Area | Technologies |
 | :--- | :--- |
