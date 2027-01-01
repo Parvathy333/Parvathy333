@@ -67,6 +67,15 @@ I'm an MCA student looking for opportunities in **software development, backend 
 
 ---
 
+## Problem solving
+
+| Platform | Repository | Focus |
+| :--- | :--- | :--- |
+| **[LeetCode](https://github.com/Parvathy333/leetcode-solutions)** | `leetcode-solutions` | DSA & SQL practice (auto-synced) |
+| **[HackerRank](https://github.com/Parvathy333/hackerrank-solutions)** | `hackerrank-solutions` | Python, SQL, C, Java & contest submissions |
+
+---
+
 ### Contribution Stats
 
 <p align="center">
